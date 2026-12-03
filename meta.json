@@ -1,0 +1,24 @@
+{
+ "id": "w276",
+ "repo": "bujunshiban-sekitoku-shoichikokushiate",
+ "repository": "https://github.com/boku-kai/bujunshiban-sekitoku-shoichikokushiate",
+ "title": "無準師範 尺牘 (聖一国師宛)",
+ "writer": "無準師範",
+ "script": "行書",
+ "era": "南宋",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://colbase.nich.go.jp/collection_items/tnm/TB-1174",
+  "license": "CC BY 4.0 互換 (ColBase 利用規約)",
+  "artist": "無準師範筆 (聖一国師あて尺牘)",
+  "credit": "ColBase (東京国立博物館)"
+ }
+}
